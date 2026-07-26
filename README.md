@@ -78,6 +78,8 @@ Schedule Trigger
 
 - [`PROMPTS.md`](./PROMPTS.md) — every prompt, system message, and expression used in the build, verbatim.
 - [`SHOW_NOTES.md`](./SHOW_NOTES.md) — video title/description options, chapters, and tags.
+- [`workflow/ai-devops-monitor.json`](./workflow/ai-devops-monitor.json) — importable n8n workflow
+  (best-effort reconstruction — see [`workflow/README.md`](./workflow/README.md) before using it).
 
 ## License
 
